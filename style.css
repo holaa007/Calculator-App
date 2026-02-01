@@ -1,0 +1,106 @@
+ 
+ *{box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+  body{
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .calculator-app {
+    background: #2b2f3a;
+    padding: 16px;
+    width: 290px;
+    height: 400px;
+  }
+
+  /*Display screen*/
+  .display{
+    background:#3f4370;
+    color: white;
+    height: 60px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    padding: 12px;
+    text-align: right;
+    font-size: 24px;
+    display: flex;
+    align-items:center;
+    justify-content: flex-end;
+  }
+  /*Button grid*/
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+   }
+
+   /*General button style*/
+   .btn { 
+    height:48px;
+    border: none;
+    border-radius: 50%;
+    font: size 16px;
+    cursor:pointer;
+    background: #3a3f50;
+    color: white;
+    transition:background 0.2s;
+   }
+
+   .btn:hover {
+    background: #4a5070;
+    color: black;
+    }
+
+    /*operator buttons*/
+    .btn-operator {
+      background: #f5a623;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-operator:hover {
+      background:#ffb84d;
+    }
+    /*clear button*/
+    .btn-clear {
+      background:  #3a3f50;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      color: white;
+    }
+  .btn-clear:hover {
+    background: #4a5070;
+  }
+  /*equals button*/
+  .btn-equals { 
+      background:  #3a3f50;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      color: white;
+      height: 48px;
+    }
+  .btn-equals:hover { 
+    background: #4a5070;
+  }
+      
+        
+    
+
+
+            
+        
+
+
+
+
+
+  
+
+   
